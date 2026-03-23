@@ -1,0 +1,6 @@
+import/
+export.cfg
+*.translation
+*.mono
+*.import
+*.tmp
